@@ -1,7 +1,8 @@
 {
-	"name": "electrobun-react-tailwind-vite",
+	"name": "electrobun-desktop-template",
+	"private": true,
 	"version": "1.0.0",
-	"description": "Electrobun app with React, Tailwind CSS, and Vite HMR",
+	"description": "Template for an Electrobun desktop app with React, Tailwind CSS, and Vite HMR",
 	"scripts": {
 		"build": "vite build && electrobun build",
 		"check": "bun run typecheck && bun run lint",

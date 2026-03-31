@@ -2,6 +2,25 @@
 
 A cross-platform Electrobun desktop app template with React, Tailwind CSS, Vite, and a capability-driven platform layer that can grow into native adapters without forcing them on day one.
 
+## Use As A GitHub Template
+
+This repository is ready to be used as a GitHub template repository.
+
+The only part that cannot be stored in git is the GitHub repository setting itself. After pushing this repo to GitHub:
+
+1. Open `Settings` in the GitHub repository.
+2. Enable `Template repository`.
+3. Users can then click `Use this template` to create a new repo from it.
+
+## After Creating A New Repo
+
+Update the default metadata before shipping:
+
+1. Rename the package in `package.json`.
+2. Set the app `name` and `identifier` in `electrobun.config.ts`.
+3. Replace the README title and description with project-specific copy.
+4. Run `bun install` and `bun run check`.
+
 ## Getting Started
 
 ```bash
